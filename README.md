@@ -12,6 +12,7 @@ Sou estudante de informática para internet, busco de transformar aprendizado em
 - PHP e modelagem MySQL
 - Docker e conteinerização
 - Lógica de Programação e Algoritmos avançados
+- Agentes de IA com python
 
 ---
 
